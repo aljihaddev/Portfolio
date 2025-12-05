@@ -1,4 +1,5 @@
 /* All common css start */
+
 * {
     margin: 0;
     padding: 0;
@@ -36,6 +37,7 @@ p {
 /* All common css end */
 
 /* Header Part Start */
+
 #headerPart {
     background: #F9F9FC;
 }
@@ -52,7 +54,7 @@ p {
 }
 
 .headerLogo:hover {
-    transform: scale(1.25);
+    transform: scale(1.1);
 }
 
 .headerMenu ul {
@@ -69,13 +71,21 @@ p {
 }
 
 .headerMenu ul li a:hover {
-    color: tomato;
-    font-size: 17px;
+    color: white;
+    font-size: 16px;
     font-weight: 700;
     padding: 10px 25px;
     line-height: 100px;
-    background: wheat;
+    background: #5E3BEE;
     border-radius: 50px;
+}
+
+.headerButton {
+    transition: .5s;
+}
+
+.headerButton:hover {
+    transform: scale(1.1);
 }
 
 .headerButton a {
@@ -89,9 +99,14 @@ p {
 }
 
 .headerButton a:hover {
-    background: rgb(138, 206, 255);
-    color: black;
-    font-size: 17px;
+    font-weight: 700;
+}
+
+.headerButton i {
+    transition: .75s;
+}
+
+.headerButton a:hover i {
     font-weight: 700;
 }
 
@@ -102,6 +117,7 @@ p {
 /* Header Part End */
 
 /* Banner Part Start */
+
 #bannerPart {
     background: #F9F9FC;
 }
@@ -142,13 +158,20 @@ p {
     border-radius: 50px;
     font-size: 14px;
     font-weight: 500;
-    transition: .6s;
+    transition: .5s;
 }
 
 .bannerButton a:hover {
-    background: rgb(138, 206, 255);
-    color: black;
-    font-size: 17px;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.bannerButton i {
+    transition: .75s;
+}
+
+.bannerButton a:hover i {
+    font-size: 16px;
     font-weight: 700;
 }
 
@@ -172,6 +195,7 @@ p {
 /* Banner Part End */
 
 /* Counter Part Start */
+
 #counterPart {
     padding: 90px;
 }
@@ -212,6 +236,7 @@ p {
 /* Counter Part End */
 
 /* Sercice Part Start */
+
 #servicePart {
     padding: 80px;
 }
@@ -280,6 +305,7 @@ p {
 /* Sercice Part End */
 
 /* Graphics Designer Part Start */
+
 #graphicsPart {
     background: #F9F9FC;
     padding: 110px;
@@ -345,6 +371,7 @@ p {
 /* Graphics Designer Part END */
 
 /* Client Part Start */
+
 .client {
     padding: 125px 0 115px 0;
 }
@@ -352,6 +379,7 @@ p {
 /* Client Part End */
 
 /* Portfolio Part Start */
+
 #portfolioPart {
     padding: 100px 0;
 }
@@ -441,6 +469,7 @@ p {
 /* Portfolio Part End */
 
 /* Testimony Part Start */
+
 .testimony {
     position: relative;
     height: 740px;
@@ -511,6 +540,7 @@ p {
     box-shadow: 37px 37px 80px 0 rgba(0, 0, 0, 0.1);
     transition: .5s;
 }
+
 .boxOne:hover {
     transform: scale(1.05);
 }
@@ -595,6 +625,7 @@ p {
     box-shadow: 37px 37px 80px 0 rgba(0, 0, 0, 0.1);
     transition: .5s;
 }
+
 .boxTwo:hover {
     transform: scale(1.05);
 }
@@ -611,6 +642,7 @@ p {
 /* Testimony Part End */
 
 /* Contact Part Start */
+
 #contactPart {
     padding-top: 130px;
 }
@@ -654,27 +686,24 @@ p {
     font-weight: 700;
     padding: 22px 42px;
     top: 298px;
-    color: black;
-    background: rgb(138, 206, 255);
 }
 
 .contact i {
     margin-right: 10px;
     font-size: 14px;
-    font-weight: 500;
-    transition: .225s;
+    font-weight: 400;
+    transition: .75s;
 }
 
 .contact a:hover i {
-    margin-right: 12px;
     font-size: 16px;
     font-weight: 700;
-    color: black;
 }
 
 /* Contact Part End */
 
 /* Footer Part Start */
+
 #footerPart {
     padding-top: 130px;
 }
@@ -707,9 +736,6 @@ p {
 
 .topLeft img:hover {
     transform: scale(1.1);
-    background: rgb(184, 179, 245);
-    padding: 10px 15px;
-    border-radius: 10px;
 }
 
 .topRight a {
@@ -720,35 +746,28 @@ p {
 
 .myMail {
     margin-top: 10px;
+}
+
+.myMail a {
+    color: #fff;
     transition: .5s;
 }
 
-.myMail:hover {
-    transform: scale(1.1);
-    background: tomato;
-    padding: 5px 10px;
-    border-radius: 5px;
-}
-
 .myMail a:hover {
-    color: black;
+    color: #5E3BEE;
 }
 
 .myCall {
     margin: 20px 0 40px 0;
-    transition: .5s;
-    display: inline-block;
 }
 
-.myCall:hover {
-    transform: scale(1.1);
-    background: tomato;
-    padding: 5px 10px;
-    border-radius: 5px;
+.myCall a {
+    color: #fff;
+    transition: .5s;
 }
 
 .myCall a:hover {
-    color: black;
+    color: #5E3BEE;
 }
 
 .socialMedia a i {
@@ -758,7 +777,7 @@ p {
 
 .socialMedia a i:hover {
     transform: scale(1.25);
-    color: tomato;
+    color: #5E3BEE;
 }
 
 .bottomFooter {
@@ -780,27 +799,7 @@ p {
 }
 
 .bottomLeft ul li a:hover {
-    color: black;
-    padding: 0 25px;
-    font-weight: 700;
-}
-
-.bottomLeft ul li {
-    transition: .5s;
-}
-
-.bottomLeft ul li:hover {
-    transform: scale(1.25);
-}
-
-.bottomLeft ul {
-    transition: .5s;
-}
-
-.bottomLeft ul:hover {
-    background: tomato;
-    padding: 10px 25px;
-    border-radius: 5px;
+    color: #5E3BEE;
 }
 
 .bottomRight {
